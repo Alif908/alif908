@@ -44,15 +44,17 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# Anchored to the repo root (leading "/") so nested folders such as
+# demos/driver/assets/packages/flutter_map/lib/ are NOT ignored.
 # Flutter source files - GitHub Pages deployment only
-android/
-ios/
-linux/
-macos/
-windows/
-lib/
-test/
-web/
-.dart_tool/
-build/
-deploy/
+/android/
+/ios/
+/linux/
+/macos/
+/windows/
+/lib/
+/test/
+/web/
+/.dart_tool/
+/build/
+/deploy/
