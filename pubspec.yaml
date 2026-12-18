@@ -1,6 +1,6 @@
 name: alif
 description: "A new Flutter project."
-publish_to: 'none'
+publish_to: "none"
 
 version: 1.0.0+1
 
@@ -13,10 +13,10 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   url_launcher: ^6.3.2
+  http: ^1.2.2
   path_provider: ^2.1.5
   open_filex: ^4.7.0
-  video_player: ^2.9.2   # <-- needed for the project demo video
-  google_fonts: ^6.2.1   # <-- Inter typeface for the premium look
+  google_fonts: ^6.2.1 # <-- Inter typeface for the premium look
 
 dev_dependencies:
   flutter_test:
@@ -30,4 +30,3 @@ flutter:
   assets:
     - assets/images/
     - assets/resume/Muhammed_Alif_Flutter_Developer_.pdf
-    - assets/vedios/
